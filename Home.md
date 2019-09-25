@@ -1,4 +1,4 @@
-Welcome to the lawsuitealtcourts wiki!
+Welcome to the lawsuite-alt-courts wiki!
 
 This project started at 2019 NCoCH, the National Day of civic hacking.  A groups of thinkers got together with the help of IT leaders from Yolo county to discuss improving the process of redirecting court cases to alternativee courts in Yolo county, via the in-house-developed case-management system, LawSuite.
 
